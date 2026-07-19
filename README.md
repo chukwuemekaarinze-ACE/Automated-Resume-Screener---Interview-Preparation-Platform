@@ -1,0 +1,1 @@
+An AI-powered recruitment platform that automates the early stages of hiring. Candidates register, upload their resumes, and apply for jobs. The backend parses the resume into structured data, compares it with job requirements, calculates a match score using predefined business rules, & uses AI service to generate personalized interview questions.
